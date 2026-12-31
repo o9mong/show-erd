@@ -29,3 +29,9 @@ Operating policy and independent service notices were clarified in NOTICE and pu
 - Direct PK, FK, UK, NN and CK controls, source/target FK selection and table-level MySQL CHECK editing.
 - Wider wrapping dropdown menus, dark/light toggle, Korean/English UI and help pages.
 - Original unmodified AGPL English text accessible from the license page.
+
+### 2026-12-31 — blue workspace refinement
+- Removed decorative color rails from table-list rows, using neutral separators and a blue expanded state.
+- Changed the old built-in teal theme to blue, including the app icon, guide, import defaults and canvas rendering of the legacy default color.
+- Stacked column names and datatype controls vertically at all viewport sizes, using the entire editor width.
+- Retained original custom colors, SQL options, and existing diagram data.
