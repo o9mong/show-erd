@@ -23,3 +23,9 @@ UI/PWA update: independent navigation rail, compact canvas dock, responsive mobi
 UI update: schema validation is now a compact header button with on-demand details; the permanent sidebar issues section has been removed.
 
 Operating policy and independent service notices were clarified in NOTICE and public/licenses.html on 2026-12-31.
+
+### 2026-12-31 — usability and language update
+- Responsive canvas/editor mode switch; no blocking mobile sidebar overlay.
+- Direct PK, FK, UK, NN and CK controls, source/target FK selection and table-level MySQL CHECK editing.
+- Wider wrapping dropdown menus, dark/light toggle, Korean/English UI and help pages.
+- Original unmodified AGPL English text accessible from the license page.
